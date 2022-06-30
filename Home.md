@@ -1,4 +1,4 @@
-Welcome to the vector wiki!
+Welcome to the Vector wiki!
 
 This Wiki contains limited documentation to assist with developing against a number of integrations
 supported by Vector.
