@@ -36,7 +36,7 @@ To search go to http://localhost:8000/en-GB/app/launcher/search. Enter search cr
 
 Configure a sink in Vector with something like this:
 
-```
+```toml
 [sinks.splunk]
 type = "splunk_hec_logs"
 inputs = ["<some_input>"]
