@@ -175,7 +175,7 @@ readinessProbe:
     port: api
 ```
 
-2. Install the private vector image into the cluster:
+2. Install the vector image into the cluster:
 
         helm install vector vector/vector -f ./vector.values.yaml
 
