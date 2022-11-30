@@ -11,7 +11,6 @@ sources:
     address: 127.0.0.1:8088
     token: "nork"
     valid_tokens: [ "nork" ]
-    log_namespace: false
 ```
 
 # Docker
