@@ -369,7 +369,7 @@ vector-0                                            1/1     Running     0       
 
 ```
 
-## NOTE: As an alternative to steps 5-7, you can run the tracer container directly with:
+### NOTE: As an alternative to steps 5-7, you can run the tracer container directly with:
 
 ```
 kubectl run tracer --image=tracer:latest --image-pull-policy=Never
