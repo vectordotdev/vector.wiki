@@ -7,7 +7,7 @@ Run a broker:
 Then run a shell to add a user in the browser:
 
 ```sh
-docker exec -it emqx baash
+docker exec -it emqx bash
 $ emqx ctl admins add zook zorkzork1 Zonk
 ```
 
