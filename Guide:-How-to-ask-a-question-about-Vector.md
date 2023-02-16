@@ -42,7 +42,7 @@ When providing snippets of configuration files, or log messages, **_please_** fo
 
 This small effort (a few extra key strokes) renders the text into a monospaced block which greatly improves the readability of your config, errors, and post in general.
 
-Formatting this way also can reveal configuration errors that you might have missed, and _not_ formatting you config, can lead to those attempting to answer your question, incorrectly reading it due to whitespace discrepancies.
+Formatting this way also can reveal configuration errors that you might have missed, and _not_ formatting your config can lead to those attempting to answer your question incorrectly reading it due to whitespace discrepancies.
 
 ### Blocks
 Blocks should be formatted with three backticks (\`\`\`)
