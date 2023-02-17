@@ -5,9 +5,10 @@ Please follow the below guidelines when posting a question:
 # Before posting
 
 ### Search for your question
+
 Use the Discord or GitHub search bar, to search for keywords related to your issue. It is quite possible someone has already asked your question before.
 
-This is especially useful if you have a specific Error message you observing.
+This is especially useful if you have a specific error message you observing.
 
 ### Check the docs
 
@@ -18,15 +19,15 @@ https://vector.dev/docs/
 ### Provide details
 
 Essential details to include:
-- What is the version (of Vector, the helm chart, the Agent, Elasticsearch API, ...)
-- What is your Vector configuration. See the below section on [how to format your config](#formatting)
-- How are you [Deploying](https://vector.dev/docs/setup/deployment/) Vector?
-- What is your complete pipeline?
+- What is the version of Vector (and the Helm chart if deploying via Helm) and the versions of any other systems in use (like Elasticsearch, NATs, etc.).
+- What is your Vector configuration. See the below section on [how to format your config](#formatting).
+- How are you [deploying](https://vector.dev/docs/setup/deployment/) Vector?
+- What is your complete deployment architecture? For example: I have Logstash agents sending to Vector over syslog that is being forwarded to Loki.
 
 Situation specific (not exhaustive):
 - Did it occur after upgrading to a new version of Vector?
 - Are you trying out Vector for the first time, or did you have a previous working configuration?
-- Is this the first time you are using [VRL](https://vector.dev/docs/reference/vrl/#learn)?
+- Is this the first time you are using [VRL](https://vector.dev/docs/reference/vrl/#learn)? If so, also try out the [VRL playground](https://playground.vrl.dev/) to debug
 
 These are just some examples of questions that may or may not apply to your situation.
 
@@ -34,13 +35,13 @@ The more specifics you can provide, the more data we have to work with and the m
 
 ### Actually ask a question
 
-Hopefully it is obvious, but in case not- if an error message is all that is provide in your post, there is not much we can do to help you.
+Hopefully it is obvious, but in case not if an error message is all that is provide in your post, there is not much we can do to help you.
 
 # Formatting
 
 When providing snippets of configuration files, or log messages, **_please_** format these with backticks.
 
-This small effort (a few extra key strokes) renders the text into a monospaced block which greatly improves the readability of your config, errors, and post in general.
+This small effort (a few extra keystrokes) renders the text into a monospaced block which greatly improves the readability of your config, errors, and post in general.
 
 Formatting this way also can reveal configuration errors that you might have missed, and _not_ formatting your config can lead to those attempting to answer your question incorrectly reading it due to whitespace discrepancies.
 
@@ -76,7 +77,7 @@ Formatting things like component names, versions etc. is done with single backti
 
 This is less critical but also helps readability a lot and is greatly appreciated.
 
-See the [Markdown documentation (#code)](https://www.markdownguide.org/basic-syntax/#code) for an explanation.
+See the [markdown documentation (#code)](https://www.markdownguide.org/basic-syntax/#code) for an explanation.
 
 For example:
 
