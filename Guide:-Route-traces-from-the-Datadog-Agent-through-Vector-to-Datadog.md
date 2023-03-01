@@ -1,5 +1,6 @@
 The below configuration files are an example of routing (only) trace events collected by the Agent, into Vector and exported to the Datadog backend.
 
+There are more than one way to feed traces into the Agent, but the python package `ddtrace` is one: https://ddtrace.readthedocs.io/en/stable/index.html
 
 ## Vector configuration:
 
