@@ -16,7 +16,7 @@ To install Rust, install `rustup-init.exe` from:
 
  
 
-Install git from [Git - Downloading Package](https://git-scm.com/download/win) 
+Install git from [Git - Downloading Package](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) 
 
  
 
@@ -26,7 +26,7 @@ Install chocolatey by pasting this into a PowerShell terminal:
 Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
 ```
 
-Install `cmake` from [Download](https://cmake.org/download/) 
+Install `cmake` from [Download](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) 
 
 Install `perl` from [Strawberry Perl for Windows](https://strawberryperl.com/) 
 
