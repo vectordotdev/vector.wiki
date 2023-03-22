@@ -38,4 +38,12 @@ Git clone the Vector project (using git bash). In a PowerShell window, cd to the
 
 You will get some errors about FilePath being null. This doesn’t seem to stop things working.
 
+You may get a `gcm : The term 'clang' is not recognized as the name of a cmdlet, function, script file, or operable program.` error.
+
+Adding the below bundled llvm bin directory from BuildTools to PATH will fix this. Note: Notice the `2022` in the file path below.
+
+```ps
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\Llvm\x64\bin
+```
+
 `cargo build` and `cargo test` should then work as normal.
