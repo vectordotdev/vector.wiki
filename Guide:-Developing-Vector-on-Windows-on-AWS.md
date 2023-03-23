@@ -70,10 +70,14 @@ $env:PATH += ";C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC
 
 ## Visual Studio Code Set up
 Install the below extensions
-    - CodeLLDB (vadimcn.vscode-lldb)
-    - Rust-Analyzer (rust-lang.rust-analyzer)
-    - crates (serayuzgur.crates)
-    - Better TOML (bungcip.better-toml)
+
+1. CodeLLDB (vadimcn.vscode-lldb)
+
+2. Rust-Analyzer (rust-lang.rust-analyzer)
+
+3. crates (serayuzgur.crates)
+
+4. Better TOML (bungcip.better-toml)
 
 Rust analyzer will not function properly since it will not use the correct feature set.
 1. Press Ctrl + Shift + P and open User Settings (JSON)
