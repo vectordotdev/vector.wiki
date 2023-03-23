@@ -18,6 +18,7 @@ This is a brief guide to developing Vector on Windows via an EC2 Windows VM.
 3. To install Rust, install `rustup-init.exe` from:
 
     - [rustup.rs - The Rust toolchain installer](https://rustup.rs/) 
+    - You may need to select "See all available versions" and use the exe for the architecture you are running on 64bit or 32bit
 
  
 
