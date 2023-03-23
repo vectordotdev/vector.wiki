@@ -9,11 +9,11 @@ This is a brief guide to developing Vector on Windows via an EC2 Windows VM.
 
  
 ## Set up Developer Environment
-1. Install Microsoft C++ Build Tools from here:
+1. Install Microsoft C++ Build Tools from here: [Microsoft C++ Build Tools - Visual Studio](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
 
-    - [Microsoft C++ Build Tools - Visual Studio](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
-
-2. Select Desktop Development with C++, also select CLang. This may get more than you need, but it works.
+    - Select Desktop Development with C++. 
+    - From Individual Components select C++ Clang compiler for Windows. 
+    - From Individual Components select MSBuild support for LLVM (clang-cl) toolset. This may get more than you need, but it works.
 
 3. To install Rust, install `rustup-init.exe` from:
 
