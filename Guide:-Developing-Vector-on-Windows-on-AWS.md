@@ -47,7 +47,7 @@ Since we are building Vector on Windows we must use the appropriate feature set
 
 `cargo build --no-default-features --features default-msvc`, `cargo test`, `cargo check` should now work.
 
-Note: If having issues with Building see 2022 Build Tools Path Update for troubleshooting
+Note: If having errors with Building, see 2022 Build Tools Path Update for troubleshooting
 
 ---
 
