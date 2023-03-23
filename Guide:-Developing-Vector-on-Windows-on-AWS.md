@@ -1,6 +1,6 @@
 This is a brief guide to developing Vector on Windows via an EC2 Windows VM.
 
-The CI that builds Vector uses a runner [with the following installed software](https://github.com/actions/runner-images/blob/main/images/win/Windows2019-Readme.md)
+The CI that builds Vector on Windows uses the Github runner [with the following installed software](https://github.com/actions/runner-images/blob/main/images/win/Windows2019-Readme.md)
 
 ## Set up AWS Instance
 
