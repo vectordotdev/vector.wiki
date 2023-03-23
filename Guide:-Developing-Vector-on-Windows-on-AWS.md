@@ -67,7 +67,7 @@ $env:PATH += ";C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC
 ```
 ---
 
-## Visual Studio Code Setup
+## Visual Studio Code Set up
 Install the below extensions
     - CodeLLDB (vadimcn.vscode-lldb)
     - Rust-Analyzer (rust-lang.rust-analyzer)
