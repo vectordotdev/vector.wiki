@@ -3,6 +3,7 @@ This is a brief guide to developing Vector on Windows via an EC2 Windows VM.
 The CI that builds Vector on Windows uses the Github runner [with the following installed software](https://github.com/actions/runner-images/blob/main/images/win/Windows2019-Readme.md), this allows us to run unix commands and use the scripts in the scripts.
 
 Note: The CI runs WSL, it won't be possible to run WSL in EC2 since EC2 itself is a Virtual Machine
+
 Note: It may be possible to set the git bash path to $env:PATH to continue with this AWS setup
 
 ## Set up AWS Instance
