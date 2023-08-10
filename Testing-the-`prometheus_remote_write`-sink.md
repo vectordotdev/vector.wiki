@@ -16,12 +16,6 @@ docker compose -f deployment/docker/docker-compose-cluster.yml stop
 ### Config
 
 ```yaml
-api:
-  address: "[::]:8686"
-  enabled: true
-  playground: true
-data_dir: /vector-data-dir
-
 sources:
   internal_metrics:
     scrape_interval_secs: 5
@@ -52,12 +46,6 @@ docker compose -f deployment/docker/docker-compose-cluster.yml stop
 ### Config
 
 ```yaml
-api:
-  address: "[::]:8686"
-  enabled: true
-  playground: true
-data_dir: /vector-data-dir
-
 sources:
   internal_metrics:
     scrape_interval_secs: 5
