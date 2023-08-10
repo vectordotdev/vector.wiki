@@ -11,6 +11,7 @@ docker-compose up -d
 
 # when you are done testing, run the following command:
 docker compose -f deployment/docker/docker-compose-cluster.yml stop
+```
 
 ### Config
 
