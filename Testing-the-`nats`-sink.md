@@ -8,7 +8,7 @@ Test that the server is running on macOS:
 
 ```
 nc localhost 4222
-
+# Output:
 # INFO {"server_id":"NBOAIIDAPL46IQ37FTZMNSKZT4FONUNK6AAVH4HF4KYRVRXDUDSRUYXV","server_name":"NBOAIIDAPL46IQ37FTZMNSKZT4FONUNK6AAVH4HF4KYRVRXDUDSRUYXV","version":"2.9.21","proto":1,"git_commit":"b2e7725","go":"go1.19.12","host":"0.0.0.0","port":4222,"headers":true,"max_payload":1048576,"client_id":4,"client_ip":"172.17.0.1","cluster":"my_cluster"}
 
 
