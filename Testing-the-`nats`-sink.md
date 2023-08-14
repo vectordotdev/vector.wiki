@@ -17,6 +17,7 @@ Or:
 telnet localhost 4222
 ```
 
+For more complex setups, please check [this page](https://docs.nats.io/running-a-nats-service/nats_docker).
 ## Config
 
 ```
