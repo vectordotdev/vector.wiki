@@ -29,7 +29,7 @@ interval = 1
 [sinks.my_nats_sink]
 type = "nats"
 inputs = [ "demo_logs" ]
-subject = "{{ protocol }}"
+subject = "protocol"
 url = "nats://localhost:4222"
 encoding.codec = "json"
 ```
