@@ -11,7 +11,7 @@ go build
 
 ### Method 2 
 
-You can setup a local HTTP server e.g.
+You can setup a local python HTTP server e.g.
 
 ```
 from http.server import BaseHTTPRequestHandler, HTTPServer
