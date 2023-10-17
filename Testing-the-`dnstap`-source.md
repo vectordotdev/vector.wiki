@@ -9,6 +9,7 @@ In the same folder as the executable create a file called `Corefile` with the fo
 ```
 . {
   dnstap unix:////tmp/dnstap.sock full
+  forward . 1.1.1.1
 }
 ```
 
