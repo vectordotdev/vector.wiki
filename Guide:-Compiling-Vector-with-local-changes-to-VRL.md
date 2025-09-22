@@ -12,4 +12,4 @@ This guide describes the steps needed to compile VRL locally and use that in the
 ```
 
 
-4. Build Vector. This _should_ work. 🙏 
+4. Build Vector.
